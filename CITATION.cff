@@ -13,6 +13,7 @@ authors:
     email: razeghi71@gmail.com
 repository-code: "https://github.com/razeghi71/SingmasterBounds"
 version: 1.0.0
+doi: 10.5281/zenodo.24758073
 date-released: 2026-12-02
 license: Apache-2.0
 keywords:

@@ -1,5 +1,7 @@
 # SingmasterBounds: Lean 4 formalization of bounds for Singmaster's conjecture
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24758073.svg)](https://doi.org/10.5281/zenodo.24758073)
+
 Let `N(t)` be the number of pairs `(n, k)` with `C(n, k) = t`. Singmaster's conjecture (1971)
 asserts that `N(t)` is bounded for `t ≥ 2`. This repository contains a complete Lean 4 / Mathlib
 formalization of two results on it: the main statement of Theorem 1.3 of Matomäki, Radziwiłł,
