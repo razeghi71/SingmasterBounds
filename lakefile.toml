@@ -1,0 +1,23 @@
+name = "SingmasterBounds"
+version = "1.0.0"
+keywords = ["math"]
+defaultTargets = ["Singmaster"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Singmaster"
+
+[[require]]
+name = "PrimeNumberTheoremAnd"
+git = "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd.git"
+rev = "471f10c8164d59ed782680c5cd5d884e632e43c9"

@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "SingmasterBounds: Lean 4 formalization of bounds for Singmaster's conjecture"
+abstract: >-
+  A Lean 4 / Mathlib formalization of the main statement of Theorem 1.3 of Matomäki, Radziwiłł,
+  Shao, Tao and Teräväinen (Q. J. Math. 73 (2022) 1137–1177): for large t, at most two
+  solutions of C(n, m) = t with exp((log n)^(2/3+ε)) ≤ m ≤ n/2; and of the unconditional bound
+  N(t) ≤ C (log t)^(1/2) for the number N(t) of occurrences of t in Pascal's triangle.
+type: software
+authors:
+  - family-names: Razeghi
+    given-names: Mohammad
+    email: razeghi71@gmail.com
+repository-code: "https://github.com/razeghi71/SingmasterBounds"
+version: 1.0.0
+date-released: 2026-12-02
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalization
+  - Singmaster's conjecture
+  - binomial coefficients
+  - exponential sums
+references:
+  - type: article
+    title: "Singmaster's conjecture in the interior of Pascal's triangle"
+    authors:
+      - family-names: Matomäki
+        given-names: Kaisa
+      - family-names: Radziwiłł
+        given-names: Maksym
+      - family-names: Shao
+        given-names: Xuancheng
+      - family-names: Tao
+        given-names: Terence
+      - family-names: Teräväinen
+        given-names: Joni
+    journal: "The Quarterly Journal of Mathematics"
+    volume: 73
+    start: 1137
+    end: 1177
+    year: 2022
+    doi: 10.1093/qmath/haac006
+    identifiers:
+      - type: other
+        value: "arXiv:2106.03335"
+  - type: unpublished
+    title: "An improved upper bound on the number of representations of an integer as a binomial coefficient"
+    authors:
+      - family-names: Whitmore
+        given-names: Ben
+    year: 2026
+    url: "https://hexagonmath.org/2611.00106"
+    identifiers:
+      - type: other
+        value: "hexagon:2611.00106"
